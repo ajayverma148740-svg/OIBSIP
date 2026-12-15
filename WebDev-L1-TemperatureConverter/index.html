@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+/* Animation */
+<canvas class="field" aria-hidden="true"></canvas>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="logo">°</div>
+            <h1>Temperature Converter</h1>
+            <p>Convert temperatures with accuracy and ease.</p>
+        </header>
+
+        <section class="converter-card">
+
+            <h2>Convert Temperature</h2>
+            <p class="subtitle">Enter a value and select your unit.</p>
+
+            <div class="input-group">
+                <label for="temperature">Temperature Value</label>
+                <input
+                    type="number"
+                    id="temperature"
+                    placeholder="Enter temperature"
+                    step="any"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="unit">Input Unit</label>
+                <select id="unit">
+                    <option value="C">Celsius (°C)</option>
+                    <option value="F">Fahrenheit (°F)</option>
+                    <option value="K">Kelvin (K)</option>
+                </select>
+            </div>
+
+            <p id="error" class="error" aria-live="polite"></p>
+
+            <button id="convertBtn" type="button">
+                Convert Temperature
+                <span>→</span>
+            </button>
+
+            <div id="results" class="results" aria-live="polite" hidden>
+
+                <h3>Conversion Results</h3>
+
+                <div class="result-grid">
+
+                    <div class="result-box">
+                        <div class="result-icon">🌡️</div>
+                        <p>Celsius</p>
+                        <h4 id="celsius">--</h4>
+                        <span>°C</span>
+                    </div>
+
+                    <div class="result-box">
+                        <div class="result-icon">🔥</div>
+                        <p>Fahrenheit</p>
+                        <h4 id="fahrenheit">--</h4>
+                        <span>°F</span>
+                    </div>
+
+                    <div class="result-box">
+                        <div class="result-icon">❄️</div>
+                        <p>Kelvin</p>
+                        <h4 id="kelvin">--</h4>
+                        <span>K</span>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <p class="footer-text">
+                Accurate temperature conversion © 2026
+            </p>
+
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
